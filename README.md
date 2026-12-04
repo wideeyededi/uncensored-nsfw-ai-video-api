@@ -4,6 +4,13 @@
 
 **English** | [**中文**](#中文版)
 
+[![PyPI version](https://img.shields.io/pypi/v/vipeak-api.svg)](https://pypi.org/project/vipeak-api/)
+[![Python SDK](https://img.shields.io/badge/Python%20SDK-pip%20install%20vipeak--api-blue)](https://github.com/wideeyededi/vipeak-api)
+[![MCP server](https://img.shields.io/badge/MCP%20server-python%20-m%20vipeak__mcp-purple)](https://github.com/wideeyededi/vipeak-api)
+
+> 🚀 **Ready to build?** Install the official SDK — `pip install vipeak-api` — and generate videos with a few lines of Python, or connect the MCP server (`python -m vipeak_mcp`) to Claude, Cursor or Codex.
+> Repo: [wideeyededi/vipeak-api](https://github.com/wideeyededi/vipeak-api) · PyPI: [vipeak-api](https://pypi.org/project/vipeak-api/)
+
 > Main site: <https://123vips.com/>
 >
 > This repository only collects product documentation, screenshots and integration notes. It does not contain the site's production code, user data, keys or deployment configuration.
@@ -33,8 +40,6 @@ Vipeak AI is an AI character video and companion creation platform. Users browse
 This repository documents the **NSFW API** of 123vips.com: an uncensored AI video generation API for adults, covering the Seedance Spicy and Wan NSFW model lines. If you are looking for an uncensored NSFW API that turns a prompt or a first frame into video, start with [API_INTEGRATION.md](./API_INTEGRATION.md) and get the official documentation from **API Access** after signing in.
 
 Note on naming: "NSFW API" is also widely used for NSFW *detection and moderation* APIs (image/video classifiers). This repository covers **generation**, not moderation — keep that in mind when comparing search results.
-
-> **Quick start:** install the official SDK with `pip install vipeak-api`, or point your MCP client at `python -m vipeak_mcp`. Repo: https://github.com/wideeyededi/vipeak-api
 
 ## Positioning and developer keywords
 
@@ -265,6 +270,9 @@ A: API documentation access includes test credits. The exact amount and billing 
 # 中文版
 
 [**English**](#english) | **中文**
+
+> 🚀 **想直接上手？** 安装官方 SDK —— `pip install vipeak-api` —— 几行 Python 就能生成视频；或用 MCP server（`python -m vipeak_mcp`）接入 Claude、Cursor、Codex。
+> 仓库：[wideeyededi/vipeak-api](https://github.com/wideeyededi/vipeak-api) · PyPI：[vipeak-api](https://pypi.org/project/vipeak-api/)
 
 > 主站地址：<https://123vips.com/>
 >
